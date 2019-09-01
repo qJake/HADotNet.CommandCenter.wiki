@@ -1,5 +1,3 @@
-Welcome to Home Assistant Command Center, or **HACC** for short!
-
 After installing and running your HACC instance, you'll be presented with the system setup page.
 
 You'll need to fill out your **Home Assistant Base URL** and generate yourself a **Long-Lived Access Token**.
