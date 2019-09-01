@@ -1,15 +1,11 @@
-Welcome to the HADotNet.CommandCenter wiki!
+Welcome to the **Home Assistant Command Center (HACC)** wiki!
 
-Articles to be written:
+HACC is a wall-mountable tablet interface for Home Assistant, with support for many different types of tiles, configurable themes, drag-and-drop layout support, and more!
 
-* System Setup
-* Tile Types
+## Build and Install
 
-## Building / Running
+* [[Installing via Docker||Installing-via-Docker]]
 
-### With Docker
+## Setup and Configuration
 
-```bat
-docker build -f HADotNet.CommandCenter/Dockerfile github.com/qJake/HADotNet.CommandCenter.git
-```
-
+* [[Initial System Setup|Initial-System-Setup]]
