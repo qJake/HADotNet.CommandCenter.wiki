@@ -27,3 +27,4 @@ You should then be able to run it.
 
 ## Next Steps
 
+Once HACC is up and running, perform the [[initial system setup|Initial System-Setup]].
