@@ -13,6 +13,26 @@ docker run -p 8095:8095 qjake/hacc
 
 Browse to [http://localhost:8095/](http://localhost:8095/) and HACC should load. Wasn't that easy? 😁
 
+### Default and Alternate OSes and Architectures
+
+The **default** image is based on Alpine Linux (AMD64). This is one of the fastest and most lightweight images.
+
+If you prefer a different container OS, or you run a different architecture (like ARMv8), the following tags are available:
+
+#### AMD64
+
+* `qjake/hacc:latest-linux-alpine-amd64` (same as `latest`)
+* `qjake/hacc:latest-linux-debian-amd64`
+* `qjake/hacc:latest-linux-ubuntu-amd64`
+
+#### ARMv8 (64-bit)
+
+* `qjake/hacc:latest-linux-debian-arm64v8`
+
+#### ARMv7 (32-bit)
+
+* `qjake/hacc:latest-linux-debian-arm32v7` (same as Hass.io addon)
+
 ## Building Your Own Docker Image From Source
 
 ### With Linux Containers
