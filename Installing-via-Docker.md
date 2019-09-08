@@ -1,5 +1,3 @@
-# Installing Via Docker
-
 ## Using the Public Image (Recommended)
 
 HACC can be loaded from a public image on **Docker Hub**, find it at: **[qjake/hacc](https://hub.docker.com/r/qjake/hacc)**
