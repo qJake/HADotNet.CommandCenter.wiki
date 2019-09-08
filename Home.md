@@ -4,6 +4,7 @@ HACC is a wall-mountable tablet interface for Home Assistant, with support for m
 
 ## Build and Install
 
+* [[Installing as a Hass.io Addon|Installing-via-Hass.io-Addons]] (Recommended)
 * [[Installing via Docker|Installing-via-Docker]]
 
 ## Setup and Configuration
