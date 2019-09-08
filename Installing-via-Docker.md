@@ -15,9 +15,7 @@ Browse to [http://localhost:8095/](http://localhost:8095/) and HACC should load.
 
 ### Default and Alternate OSes and Architectures
 
-The **default** image is based on Alpine Linux (AMD64). This is one of the fastest and most lightweight images.
-
-If you prefer a different container OS, or you run a different architecture (like ARMv8), the following tags are available:
+The **default** image is based on Debian (AMD64). If you prefer a different container OS, or you run a different architecture (like ARMv8), the following tags are available:
 
 #### AMD64
 
