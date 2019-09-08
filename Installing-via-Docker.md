@@ -17,8 +17,8 @@ The **default** image is based on Debian (AMD64). If you prefer a different cont
 
 #### AMD64
 
-* `qjake/hacc:latest-linux-alpine-amd64` (same as `latest`)
-* `qjake/hacc:latest-linux-debian-amd64`
+* `qjake/hacc:latest-linux-alpine-amd64`
+* `qjake/hacc:latest-linux-debian-amd64` (same as `latest`)
 * `qjake/hacc:latest-linux-ubuntu-amd64`
 
 #### ARMv8 (64-bit)
