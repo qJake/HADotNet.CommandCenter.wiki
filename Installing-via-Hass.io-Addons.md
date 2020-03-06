@@ -4,7 +4,7 @@ HACC can be run via the Hass.io Addon system. This is the preferred method of ru
 
 ## Installation
 
-1. Navigate to the Hass.io tab in Home Assistant.
+1. Navigate to the **Supervisor** tab in Home Assistant. (*Note: For older versions, this tab may be called "Hass.io".*)
 2. Click the **Add-on Store** tab, and in the box that says *Add new repository by URL*, enter this custom URL:  
    `https://github.com/qJake/hassio-addon-repository`
 3. Press **Add**.
